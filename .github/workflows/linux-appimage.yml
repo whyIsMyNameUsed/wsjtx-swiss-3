@@ -1,0 +1,13 @@
+name: Linux AppImage
+
+on:
+  workflow_dispatch:
+
+jobs:
+  linux:
+    uses: ./.github/workflows/build-linux.yml
+    with:
+      version: "3.0.2-swiss3"
+      hamlib_branch: "4.7.1"
+      arch: "x86_64"
+      release_channel: "GA"
